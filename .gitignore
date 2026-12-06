@@ -1,0 +1,14 @@
+# 비밀값
+.env
+.env.*
+*.pem
+*.key
+
+# 내 컴퓨터 전용
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+
+# 받아 둔 원본 캐시 (RS 사이트 페이지 사본, RS 전체 표, 주가 원본) - fetch_data.py 로 다시 만들 수 있음
+/data/
